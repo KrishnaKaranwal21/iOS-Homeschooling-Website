@@ -1,4 +1,4 @@
 :HL["/iOS-Homeschooling-Website/_next/static/chunks/3qu1elcf-4q0f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"terms","h":64,"c":"$Q2"}]]
-0:{"b":"qRPgsE2PKpcL-2D0Ec1sr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"rE7dwo1G9lAw_xOwL7P5P","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
