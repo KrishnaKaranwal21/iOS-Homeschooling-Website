@@ -141,7 +141,6 @@ export const privacy = {
 export const pricing = {
   id: "pricing",
   title: "Free to start. Backup if you want it.",
-  placeholderNote: "Prices are placeholders until final.",
   free: {
     name: "Learnook",
     price: "Free",

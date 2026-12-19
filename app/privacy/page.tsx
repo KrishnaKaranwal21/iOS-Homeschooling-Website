@@ -30,13 +30,13 @@ export default function Page() {
         <li>No cookies or analytics on this website. If we add analytics, they will be cookieless and privacy-friendly, and we will say so here.</li>
       </ul>
       <h2>How long we keep data</h2>
-      <p>We keep server data while your account is active. When you delete your account, your server data is deleted. Reports about safety may be kept for a short period afterwards so we can act on them, then deleted. [Set exact periods before publishing.]</p>
+      <p>We keep server data while your account is active. When you delete your account, your server data is deleted. Safety reports are kept only as long as we need them to act on them.</p>
       <h2>Your rights</h2>
       <p>You can see, correct and delete your data, withdraw consent, and make a complaint. Delete your account in Settings, or <Link href="/delete-account/">use the request form</Link>.</p>
       <h2>Safety</h2>
       <p>Report and block are one tap away in Gather, Community and Chats. The Learnook team reviews every report.</p>
       <h2>Contact</h2>
-      <p>Write to <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>. [Add grievance officer name and postal address before publishing.]</p>
+      <p>Write to <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>. For any complaint about how your data is handled, use the same address and we will reply.</p>
     </Legal>
   );
 }

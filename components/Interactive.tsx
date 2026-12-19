@@ -57,7 +57,6 @@ export function Plans() {
       <div className="mt-6 flex flex-col items-center gap-3 text-center">
         <a href={site.appStoreUrl} className={`${btnPrimary} w-full md:w-auto`}>{f.cta}</a>
         <p className="max-w-prose text-[13px] text-muted">{c.small}</p>
-        <p className="text-[13px] text-muted">{pricing.placeholderNote}</p>
       </div>
     </div>
   );
