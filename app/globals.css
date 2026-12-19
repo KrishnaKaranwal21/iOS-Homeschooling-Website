@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colour tokens: taken from the app */
+  --color-page: #FAFAF8;
+  --color-surface: #FFFFFF;
+  --color-linen: #F8F6F0;
+  --color-ink: #1B1D1C;
+  --color-ink-hover: #2E2F30;
+  --color-disabled: #AFAFB4;
+  --color-muted: #6E6E78;          /* secondary text */
+  --color-body: #6B6885;           /* purple-grey body text, nudged from #77748F to pass 4.5:1 on linen */
+  --color-body-soft: #77748F;      /* the app's value: only for large or decorative text */
+  --color-deep: #3D2FA0;
+  --color-accent: #7457C8;
+  --color-lilac: #EFEBFC;
+  --color-lilac-border: #DDD7F5;
+  --color-lavender: #D0C8FA;
+  --color-chip: #F0EFF8;
+  --color-line: #EFECE6;
+  --color-field: #F0F0F3;
+  --color-pink: #F7C9C9;
+  --color-pink-soft: #FFF0F0;
+  --color-yellow: #FFF7B0;
+  --color-lime: #E6F56E;
+  --color-coral: #F0937E;
+  --color-tab: #6F6A9A;
+  --color-gather-accent: #7457C8;
+  --color-mint: #D9F2E6;
+  --color-mint-deep: #2F7D5B;
+
+  /* Radii */
+  --radius-card: 24px;
+  --radius-tile: 14px;
+  --radius-icon: 11px;
+
+  /* Layout */
+  --container-content: 1120px;
+  --container-prose: 640px;
+
+  /* Depth */
+  --shadow-card: 0 1px 2px rgba(27, 29, 28, 0.04);
+  --shadow-float: 0 16px 40px rgba(27, 29, 28, 0.12);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem; /* 17px */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { letter-spacing: -0.5px; color: var(--color-ink); }
+
+:focus-visible {
+  outline: 3px solid rgb(116 87 200 / 0.4);
+  outline-offset: 2px;
+  border-radius: 12px;
+}
+
+/* Scroll reveal: only hides content when JS is running */
+.js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 280ms ease-out, transform 280ms ease-out; }
+.js .reveal.in { opacity: 1; transform: none; }
+
+@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+.floaty { animation: floaty 6s ease-in-out infinite; }
+.floaty-b { animation: floaty 7s ease-in-out -2s infinite; }
+
+.card-hover { transition: border-color 200ms ease, transform 200ms ease; }
+.card-hover:hover { border-color: rgb(116 87 200 / 0.4); transform: translateY(-2px); }
+
+.btn-press { transition: background-color 150ms ease, transform 100ms ease; }
+.btn-press:active { transform: scale(0.98); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .floaty, .floaty-b { animation: none; }
+  .card-hover, .btn-press { transition: none; }
+  .card-hover:hover { transform: none; }
+}
+
+.sr-only-focusable:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
