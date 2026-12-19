@@ -8,7 +8,7 @@ export const site = {
   supportEmail: "support@learnook.example", // TODO
   title: "Learnook: homeschool planning for NIOS families",
   description:
-    "Learnook plans each week around how your child really learns, follows the NIOS syllabus, and connects you with homeschool families nearby. Free on iPhone.",
+    "Learnook plans each week around how your child really learns, follows the NIOS syllabus, and connects you with homeschool families nearby.",
 };
 
 export const nav = {
@@ -17,7 +17,6 @@ export const nav = {
     { label: "Gather", href: "/#gather" },
     { label: "Community", href: "/#community" },
     { label: "Privacy", href: "/#privacy" },
-    { label: "Pricing", href: "/#pricing" },
   ],
   cta: "Download",
 };
@@ -27,8 +26,7 @@ export const hero = {
   lead: "Learnook plans each week around how your child really learns, follows the NIOS syllabus, and connects you with families nearby.",
   primary: "Download on the App Store",
   secondary: "See how it works",
-  trust: "Free to use · Made for NIOS · Your child's learning stays on your phone",
-  chips: ["Why this plan: Friday is lighter", "Maya finished 15 of 20 tasks", "NIOS · Level B"],
+  trust: "Made for NIOS · Your child's learning stays on your phone",
 };
 
 export const planning = {
@@ -138,26 +136,6 @@ export const privacy = {
   link: "Read our privacy policy",
 };
 
-export const pricing = {
-  id: "pricing",
-  title: "Free to start. Backup if you want it.",
-  free: {
-    name: "Learnook",
-    price: "Free",
-    body: "Planning, syllabus, Gather, Community, Chats and widgets.",
-    cta: "Download",
-  },
-  cloud: {
-    name: "Cloud backup",
-    price: "₹49 a month",
-    alt: "or ₹399 a year",
-    badge: "Save 30%",
-    trial: "First month free",
-    body: "Keep a safe copy of your children's learning and restore it on a new phone.",
-    small: "Paid through your Apple ID. Cancel any time in Settings → Apple ID → Subscriptions.",
-  },
-};
-
 export const faq = {
   title: "Questions parents ask",
   items: [
@@ -174,7 +152,7 @@ export const faq = {
 
 export const finalCta = {
   title: "Start your first week tonight.",
-  lead: "Free on iPhone. No sign-up needed to look around.",
+  lead: "No sign-up needed to look around.",
 };
 
 export const footer = {
@@ -189,5 +167,4 @@ export const footer = {
   ],
   made: "Made in India.",
   copyright: `© ${new Date().getFullYear()} Learnook. All rights reserved.`,
-  trademark: "Apple, the Apple logo and App Store are trademarks of Apple Inc. NIOS is a separate organisation; Learnook is not run by or endorsed by NIOS.",
 };

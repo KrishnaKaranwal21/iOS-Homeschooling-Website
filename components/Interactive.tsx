@@ -1,9 +1,8 @@
 "use client";
 import { useId, useState } from "react";
-import { ChevronDown, Check } from "lucide-react";
-import { faq, pricing } from "@/content/site";
+import { ChevronDown } from "lucide-react";
+import { faq, site } from "@/content/site";
 import { btnPrimary } from "./ui";
-import { site } from "@/content/site";
 
 export function Faq() {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
@@ -24,40 +23,6 @@ export function Faq() {
           </div>
         );
       })}
-    </div>
-  );
-}
-
-/** Purely visual plan picker, echoing the app's. */
-export function Plans() {
-  const [sel, setSel] = useState<"free" | "cloud">("cloud");
-  const f = pricing.free, c = pricing.cloud;
-  const Radio = ({ on }: { on: boolean }) => (
-    <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full ${on ? "bg-accent text-white" : "border-2 border-line bg-white"}`}>{on && <Check size={16} strokeWidth={2.5} aria-hidden="true" />}</span>
-  );
-  const cls = (on: boolean) => `card-hover flex flex-col rounded-card p-6 text-left ${on ? "border-2 border-accent bg-lilac/60" : "border border-line bg-page"}`;
-  return (
-    <div>
-      <div role="radiogroup" aria-label="Plans" className="grid gap-4 md:grid-cols-2">
-        <button type="button" role="radio" aria-checked={sel === "free"} onClick={() => setSel("free")} className={cls(sel === "free")}>
-          <span className="flex items-start justify-between gap-3"><span className="text-xl font-bold">{f.name}</span><Radio on={sel === "free"} /></span>
-          <span className="mt-2 text-4xl font-extrabold tracking-tight">{f.price}</span>
-          <span className="mt-3 text-body">{f.body}</span>
-        </button>
-        <button type="button" role="radio" aria-checked={sel === "cloud"} onClick={() => setSel("cloud")} className={cls(sel === "cloud")}>
-          <span className="flex items-start justify-between gap-3">
-            <span className="flex flex-wrap items-center gap-2"><span className="text-xl font-bold">{c.name}</span><span className="rounded-full bg-lilac px-2.5 py-1 text-[13px] font-semibold text-deep ring-1 ring-lilac-border">{c.badge}</span></span>
-            <Radio on={sel === "cloud"} />
-          </span>
-          <span className="mt-2 text-4xl font-extrabold tracking-tight">{c.price}</span>
-          <span className="text-body">{c.alt} · <strong className="text-ink">{c.trial}</strong></span>
-          <span className="mt-3 text-body">{c.body}</span>
-        </button>
-      </div>
-      <div className="mt-6 flex flex-col items-center gap-3 text-center">
-        <a href={site.appStoreUrl} className={`${btnPrimary} w-full md:w-auto`}>{f.cta}</a>
-        <p className="max-w-prose text-[13px] text-muted">{c.small}</p>
-      </div>
     </div>
   );
 }

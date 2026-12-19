@@ -1,7 +1,9 @@
+import Image from "next/image";
+import logo from "@/public/learnook.png";
 import Link from "next/link";
 import {
   Sparkles, BookOpen, CalendarCheck, Check, Smartphone, EyeOff, MapPin, Flag, Trash2,
-  FlaskConical, Palette, Trees, Leaf, Download, type LucideProps,
+  FlaskConical, Palette, Trees, Download, type LucideProps,
 } from "lucide-react";
 import { site } from "@/content/site";
 
@@ -29,12 +31,14 @@ export function Chip({ children, className = "" }: { children: React.ReactNode; 
   return <span className={`inline-flex items-center rounded-full bg-chip px-3 py-1.5 text-sm text-deep ${className}`}>{children}</span>;
 }
 
+export function AppLogo({ size }: { size: number }) {
+  return <Image src={logo} alt="" width={size} height={size} className="shrink-0 rounded-[22%]" />;
+}
+
 export function Wordmark({ size = 22 }: { size?: number }) {
   return (
     <span className="inline-flex items-center gap-2 font-extrabold tracking-tight text-ink" style={{ fontSize: size }}>
-      <span className="inline-flex items-center justify-center rounded-[9px] bg-lilac text-deep" style={{ width: size * 1.35, height: size * 1.35 }}>
-        <Leaf size={size * 0.8} strokeWidth={1.75} aria-hidden="true" />
-      </span>
+      <AppLogo size={size * 2} />
       Learnook
     </span>
   );
@@ -64,15 +68,15 @@ export function AppStoreBadge({ className = "" }: { className?: string }) {
 export function Section({ id, tone = "page", children, className = "" }: { id?: string; tone?: "page" | "linen" | "pink"; children: React.ReactNode; className?: string }) {
   const bg = tone === "linen" ? "bg-linen" : tone === "pink" ? "bg-pink-soft" : "";
   return (
-    <section id={id} className={`${bg} py-16 md:py-24 ${className}`}>
-      <div className="mx-auto w-full max-w-content px-5 md:px-8">{children}</div>
+    <section className={`${bg} py-16 md:py-24 ${className}`}>
+      <div id={id} className="mx-auto w-full max-w-content px-5 md:px-8">{children}</div>
     </section>
   );
 }
 
 export function SectionHead({ title, lead, center = false }: { title: string; lead?: string; center?: boolean }) {
   return (
-    <div className={`mb-10 max-w-prose md:mb-14 ${center ? "mx-auto text-center" : ""}`}>
+    <div className={`mb-6 max-w-prose md:mb-5 ${center ? "mx-auto text-center" : ""}`}>
       <h2 className="text-[1.75rem] font-extrabold leading-tight md:text-[2.5rem]">{title}</h2>
       {lead && <p className="mt-3 text-body">{lead}</p>}
     </div>
@@ -94,7 +98,7 @@ export function CheckList({ items }: { items: string[] }) {
 
 export function Card({ children, className = "", tone = "lilac", hover = true }: { children: React.ReactNode; className?: string; tone?: "lilac" | "neutral"; hover?: boolean }) {
   return (
-    <div className={`rounded-card border bg-surface p-5 shadow-card md:p-6 ${tone === "lilac" ? "border-lilac-border" : "border-line"} ${hover ? "card-hover" : ""} ${className}`}>
+    <div className={`rounded-card border bg-surface p-5 shadow-card ${tone === "lilac" ? "border-lilac-border" : "border-line"} ${hover ? "card-hover" : ""} ${className}`}>
       {children}
     </div>
   );
