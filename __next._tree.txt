@@ -1,0 +1,3 @@
+:HL["/iOS-Homeschooling-Website/_next/static/chunks/3qu1elcf-4q0f.css","style"]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"qRPgsE2PKpcL-2D0Ec1sr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://krishnakaranwal21.github.io/iOS-Homeschooling-Website/sitemap.xml
